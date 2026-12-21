@@ -4,5 +4,18 @@
   "createdAt": "2026-12-21T07:44:13.982Z",
   "filename": "c023b057-b3da-4e12-9b7d-cbe658234fc8.json",
   "geminiStarted": false,
-  "messages": []
+  "messages": [
+    {
+      "id": "30882d2d-335e-4a0f-8f59-1d53dd92b1e1",
+      "role": "user",
+      "content": "tôi đã upload 1 file zip, nó là 1 mod skin liên quân biến nak thành gawr gura, bây giờ tôi muốn tự mod skin riêng á, bạn có thể giải mã xem nó mod như nào không",
+      "status": "pending",
+      "model": "gemini-helium-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": null,
+      "created_at": "2026-12-21T07:44:18.775Z",
+      "sender": "ios",
+      "is_cancelled": false
+    }
+  ]
 }
